@@ -149,10 +149,9 @@ The design features a **dark UI** aesthetic with **blue-to-purple gradients** an
 ## 📂 GitHub Repository
 
 ```
-https://github.com/Devansh032409/CodeOrbit-SaaSLandingPage
+https://github.com/Devansh032409/CodeOrbit-SaaSLandingPage/tree/main
 ```
 
-> ⭐ If you found this project useful or impressive, please consider **starring the repository** — it helps a lot and means the world to a developer!
 
 ---
 
