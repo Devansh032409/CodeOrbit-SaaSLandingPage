@@ -120,18 +120,16 @@ The design features a **dark UI** aesthetic with **blue-to-purple gradients** an
 
 > 
 ### 🌟 Hero Section
-| Desktop | Mobile |
-|---------|--------|
-| *(`.\assests\Hero.png`)* 
+ (`.\assests\Hero.png`)
 
 ### 🃏 Features Grid
-*(`.\assests\features.png`)*
+(`.\assests\features.png`)
 
 ### 💰 Pricing Cards
-*(`.\assests\prices.png`)*
+(`.\assests\prices.png`)
 
 ### ❓ FAQ Accordion
-*(`.\assests\faqs.png`)*
+(`.\assests\faqs.png`)
 
 ---
 
