@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Primary Meta Tags -->
+    <title>NeuroAI - Next Generation AI Platform</title>
+    <meta name="title" content="NeuroAI - Next Generation AI Platform">
+    <meta name="description" content="NeuroAI provides state-of-the-art artificial intelligence solutions for modern startups. Build faster, smarter, and scale infinitely.">
+    <meta name="keywords" content="AI, Artificial Intelligence, SaaS, Startup, Machine Learning, Automation">
+    <meta name="author" content="NeuroAI Inc.">
+    <meta name="theme-color" content="#030308">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://neuroai.com/">
+    <meta property="og:title" content="NeuroAI - Next Generation AI Platform">
+    <meta property="og:description" content="NeuroAI provides state-of-the-art artificial intelligence solutions for modern startups.">
+    <meta property="og:image" content="https://neuroai.com/images/meta-image.jpg">
+    
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:url" content="https://neuroai.com/">
+    <meta property="twitter:title" content="NeuroAI - Next Generation AI Platform">
+    <meta property="twitter:description" content="NeuroAI provides state-of-the-art artificial intelligence solutions for modern startups.">
+    <meta property="twitter:image" content="https://neuroai.com/images/meta-image.jpg">
+
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧠</text></svg>">
+    
+    <!-- CSS & Fonts Preconnect (Performance) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Phosphor Icons (Deferred for performance) -->
+    <script defer src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <!-- Main Script (Deferred) -->
+    <script defer src="js/script.js"></script>
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader" class="loader-container">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav id="navbar" aria-label="Main Navigation">
+        <div class="container nav-container">
+            <a href="#" class="logo" aria-label="NeuroAI Home">
+                <i class="ph-fill ph-brain" aria-hidden="true"></i>
+                NeuroAI
+            </a>
+            <ul class="nav-links" role="menubar">
+                <li role="none"><a href="#features" role="menuitem">Features</a></li>
+                <li role="none"><a href="#how-it-works" role="menuitem">How It Works</a></li>
+                <li role="none"><a href="#pricing" role="menuitem">Pricing</a></li>
+                <li role="none"><a href="#faq" role="menuitem">FAQ</a></li>
+            </ul>
+            <a href="#pricing" class="btn btn-primary nav-cta">Get Started</a>
+            
+            <button class="mobile-menu-btn" aria-label="Toggle mobile menu" aria-expanded="false">
+                <i class="ph ph-list" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main>
+        <!-- Hero Section -->
+        <header id="hero" class="hero">
+            <div class="glow-bg glow-1" aria-hidden="true"></div>
+            <div class="glow-bg glow-2" aria-hidden="true"></div>
+            
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div class="badge fade-up">🚀 Introducing NeuroAI 2.0</div>
+                    <h1 class="fade-up delay-1">Empower Your Business with <span class="gradient-text">Intelligent AI</span></h1>
+                    <p class="fade-up delay-2">Automate workflows, gain smart analytics, and scale infinitely with our cutting-edge neural networks tailored for professional startups.</p>
+                    <div class="hero-btns fade-up delay-3">
+                        <a href="#pricing" class="btn btn-primary btn-large">Start for Free</a>
+                        <a href="#how-it-works" class="btn btn-secondary btn-large">
+                            <i class="ph ph-play-circle" aria-hidden="true"></i> View Demo
+                        </a>
+                    </div>
+                    <div class="trusted-by fade-up delay-4">
+                        <p>Trusted by innovative companies</p>
+                        <div class="trusted-logos">
+                            <i class="ph ph-stripe-logo" aria-label="Stripe"></i>
+                            <i class="ph ph-slack-logo" aria-label="Slack"></i>
+                            <i class="ph ph-github-logo" aria-label="GitHub"></i>
+                            <i class="ph ph-figma-logo" aria-label="Figma"></i>
+                            <i class="ph ph-discord-logo" aria-label="Discord"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper fade-in delay-5">
+                    <div class="glass-panel image-panel">
+                        <!-- Added loading="lazy" and descriptive alt text -->
+                        <img src="images/hero.png" alt="Abstract 3D illustration of a neural network glowing in blue and purple" class="hero-image" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Features Section -->
+        <section id="features" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Powerful <span class="gradient-text">Features</span></h2>
+                    <p class="section-subtitle">Everything you need to build and scale AI-driven applications instantly.</p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card glass-panel reveal reveal-delay-1" tabindex="0">
+                        <div class="feature-icon" aria-hidden="true"><i class="ph ph-chats-circle"></i></div>
+                        <h3>AI Chatbot</h3>
+                        <p>Engage your customers 24/7 with a highly intelligent, context-aware conversational agent.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal reveal-delay-2" tabindex="0">
+                        <div class="feature-icon" aria-hidden="true"><i class="ph ph-chart-line-up"></i></div>
+                        <h3>Smart Analytics</h3>
+                        <p>Predictive analytics and deep insights to help you make data-driven decisions faster.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal reveal-delay-3" tabindex="0">
+                        <div class="feature-icon" aria-hidden="true"><i class="ph ph-lightning"></i></div>
+                        <h3>Automation</h3>
+                        <p>Streamline complex business processes with custom automated AI workflows.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal reveal-delay-1" tabindex="0">
+                        <div class="feature-icon" aria-hidden="true"><i class="ph ph-lock-key"></i></div>
+                        <h3>Cloud Security</h3>
+                        <p>Enterprise-grade security ensuring your models and data are always protected.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal reveal-delay-2" tabindex="0">
+                        <div class="feature-icon" aria-hidden="true"><i class="ph ph-plugs"></i></div>
+                        <h3>API Integration</h3>
+                        <p>Seamlessly integrate our models into your existing tech stack with robust APIs.</p>
+                    </div>
+                    <div class="feature-card glass-panel reveal reveal-delay-3" tabindex="0">
+                        <div class="feature-icon" aria-hidden="true"><i class="ph ph-headset"></i></div>
+                        <h3>24/7 Support</h3>
+                        <p>Our team of AI experts is always available to help you troubleshoot and scale.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Section -->
+        <section id="how-it-works" class="section alt-bg">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">How It <span class="gradient-text">Works</span></h2>
+                    <p class="section-subtitle">Get up and running in three simple steps.</p>
+                </div>
+                
+                <div class="steps-container">
+                    <div class="step glass-panel reveal reveal-delay-1">
+                        <div class="step-number" aria-hidden="true">01</div>
+                        <h3>Connect Your Data</h3>
+                        <p>Securely link your data sources using our one-click integrations.</p>
+                    </div>
+                    <div class="step-connector reveal reveal-delay-2" aria-hidden="true"></div>
+                    <div class="step glass-panel reveal reveal-delay-3">
+                        <div class="step-number" aria-hidden="true">02</div>
+                        <h3>Train Your Model</h3>
+                        <p>Our automated systems train a customized AI model tailored for you.</p>
+                    </div>
+                    <div class="step-connector reveal reveal-delay-4" aria-hidden="true"></div>
+                    <div class="step glass-panel reveal reveal-delay-5">
+                        <div class="step-number" aria-hidden="true">03</div>
+                        <h3>Deploy & Scale</h3>
+                        <p>Deploy instantly via our API and scale effortlessly as you grow.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section id="pricing" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Simple <span class="gradient-text">Pricing</span></h2>
+                    <p class="section-subtitle">No hidden fees. Choose the best plan for your team.</p>
+                </div>
+                
+                <div class="pricing-grid">
+                    <!-- Basic Plan -->
+                    <div class="pricing-card glass-panel reveal reveal-delay-1">
+                        <div class="plan-name">Basic</div>
+                        <div class="plan-price">$29<span>/mo</span></div>
+                        <p class="plan-desc">Perfect for individuals and small startups.</p>
+                        <ul class="plan-features">
+                            <li><i class="ph ph-check-circle" aria-hidden="true"></i> 10,000 API Calls</li>
+                            <li><i class="ph ph-check-circle" aria-hidden="true"></i> Standard Analytics</li>
+                            <li><i class="ph ph-check-circle" aria-hidden="true"></i> Email Support</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary btn-block">Get Started</a>
+                    </div>
+                    <!-- Pro Plan -->
+                    <div class="pricing-card glass-panel popular reveal reveal-delay-2">
+                        <div class="popular-badge">Most Popular</div>
+                        <div class="plan-name">Pro</div>
+                        <div class="plan-price">$99<span>/mo</span></div>
+                        <p class="plan-desc">For growing businesses needing advanced AI.</p>
+                        <ul class="plan-features">
+                            <li><i class="ph ph-check-circle" aria-hidden="true"></i> 100,000 API Calls</li>
+                            <li><i class="ph ph-check-circle" aria-hidden="true"></i> Advanced Analytics</li>
+                            <li><i class="ph ph-check-circle" aria-hidden="true"></i> Priority Support</li>
+                            <li><i class="ph ph-check-circle" aria-hidden="true"></i> Custom Workflows</li>
+                        </ul>
+                        <a href="#" class="btn btn-primary btn-block">Get Started</a>
+                    </div>
+                    <!-- Enterprise Plan -->
+                    <div class="pricing-card glass-panel reveal reveal-delay-3">
+                        <div class="plan-name">Enterprise</div>
+                        <div class="plan-price">Custom</div>
+                        <p class="plan-desc">Tailored solutions for large-scale operations.</p>
+                        <ul class="plan-features">
+                            <li><i class="ph ph-check-circle" aria-hidden="true"></i> Unlimited API Calls</li>
+                            <li><i class="ph ph-check-circle" aria-hidden="true"></i> Dedicated Account Manager</li>
+                            <li><i class="ph ph-check-circle" aria-hidden="true"></i> 24/7 Phone Support</li>
+                            <li><i class="ph ph-check-circle" aria-hidden="true"></i> On-premise Options</li>
+                        </ul>
+                        <a href="#" class="btn btn-secondary btn-block">Contact Sales</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="section alt-bg">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Loved by <span class="gradient-text">Founders</span></h2>
+                    <p class="section-subtitle">See what our customers have to say about NeuroAI.</p>
+                </div>
+                
+                <div class="testimonials-grid">
+                    <div class="testimonial-card glass-panel reveal reveal-delay-1" tabindex="0">
+                        <div class="rating" aria-label="5 out of 5 stars">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="quote">"NeuroAI completely transformed our customer service workflow. The AI chatbot integration was seamless and saved us countless hours."</p>
+                        <div class="author">
+                            <div class="author-avatar" aria-hidden="true">S</div>
+                            <div class="author-info">
+                                <h4>Sarah Jenkins</h4>
+                                <span>CTO at TechFlow</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-panel reveal reveal-delay-2" tabindex="0">
+                        <div class="rating" aria-label="5 out of 5 stars">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="quote">"The smart analytics provided by NeuroAI helped us identify trends we didn't even know existed. Highly recommend for any data-driven startup."</p>
+                        <div class="author">
+                            <div class="author-avatar" aria-hidden="true">M</div>
+                            <div class="author-info">
+                                <h4>Michael Chen</h4>
+                                <span>Founder of DataSync</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section id="faq" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2 class="section-title">Frequently Asked <span class="gradient-text">Questions</span></h2>
+                </div>
+                
+                <div class="faq-container">
+                    <div class="faq-item glass-panel reveal reveal-delay-1">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-1">
+                            What makes NeuroAI different?
+                            <i class="ph ph-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-1" aria-hidden="true">
+                            <p>Our platform uses proprietary models optimized for speed and cost-efficiency, specifically designed for startup use cases rather than general-purpose chatting.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-panel reveal reveal-delay-2">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-2">
+                            Can I integrate NeuroAI with my current stack?
+                            <i class="ph ph-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-2" aria-hidden="true">
+                            <p>Yes! We offer robust RESTful APIs, SDKs for Python, Node.js, and Go, as well as native integrations with popular tools like Slack and Zapier.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-panel reveal reveal-delay-3">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-3">
+                            How secure is my data?
+                            <i class="ph ph-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-3" aria-hidden="true">
+                            <p>Security is our top priority. We use end-to-end encryption, regular security audits, and we never use your private data to train our foundational models.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item glass-panel reveal reveal-delay-4">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq-ans-4">
+                            Is there a free trial?
+                            <i class="ph ph-caret-down" aria-hidden="true"></i>
+                        </button>
+                        <div class="faq-answer" id="faq-ans-4" aria-hidden="true">
+                            <p>Yes, we offer a generous 14-day free trial on our Pro plan with full access to all features so you can fully evaluate the platform.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="section newsletter-section">
+            <div class="container">
+                <div class="newsletter-box glass-panel reveal">
+                    <h2>Join the <span class="gradient-text">AI Revolution</span></h2>
+                    <p>Subscribe to our newsletter for the latest AI insights, product updates, and exclusive startup resources.</p>
+                    <form class="newsletter-form" id="newsletterForm" aria-label="Newsletter Subscription">
+                        <label for="emailInput" class="visually-hidden">Email address</label>
+                        <input type="email" id="emailInput" placeholder="Enter your email address" required aria-required="true">
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid reveal">
+                <div class="footer-brand">
+                    <a href="#" class="logo" aria-label="NeuroAI Home">
+                        <i class="ph-fill ph-brain" aria-hidden="true"></i>
+                        NeuroAI
+                    </a>
+                    <p>Next generation artificial intelligence platform for ambitious startups. Build faster, smarter, and scale infinitely.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter"><i class="ph ph-twitter-logo" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="ph ph-linkedin-logo" aria-hidden="true"></i></a>
+                        <a href="#" aria-label="GitHub"><i class="ph ph-github-logo" aria-hidden="true"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Product</h3>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#pricing">Pricing</a></li>
+                        <li><a href="#">API Documentation</a></li>
+                        <li><a href="#">Integrations</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Company</h3>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 NeuroAI Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top glass-panel" aria-label="Scroll back to top">
+        <i class="ph ph-arrow-up" aria-hidden="true"></i>
+    </button>
+
+</body>
+</html>
