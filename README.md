@@ -15,8 +15,6 @@
 
 <br/>
 
-[🚀 Live Demo](#) &nbsp;·&nbsp; [📁 Repository](#-github-repository) &nbsp;·&nbsp; [🐛 Report Bug](#) &nbsp;·&nbsp; [✨ Request Feature](#)
-
 </div>
 
 ---
@@ -120,21 +118,20 @@ The design features a **dark UI** aesthetic with **blue-to-purple gradients** an
 ---
 ## 📸 Screenshots
 
-> _To capture screenshots, use the **GoFullPage** Chrome extension or press `F12` → device toolbar for mobile views._
-
+> 
 ### 🌟 Hero Section
 | Desktop | Mobile |
 |---------|--------|
-| *(Add `.\assests\Hero.png"`)* | *(Add `.\assests\Hero.png"`)* |
+| *(`.\assests\Hero.png`)* 
 
 ### 🃏 Features Grid
-*(Add `".\assests\features.png`)*
+*(`.\assests\features.png`)*
 
 ### 💰 Pricing Cards
-*(Add `.\assests\prices.png`)*
+*(`.\assests\prices.png`)*
 
 ### ❓ FAQ Accordion
-*(Add `.\assests\faqs.png`)*
+*(`.\assests\faqs.png`)*
 
 ---
 
